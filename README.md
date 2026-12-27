@@ -10,7 +10,7 @@ Prožij celý život rok po roku, od školky po důchod. Hraje se sám, nebo až
 
 Když se přesto objeví modré okno „Systém Windows ochránil váš počítač“, klikni na **Další informace** a pak na **Přesto spustit**. Ukazuje se proto, že hra nemá placený certifikát vydavatele.
 
-Fotky postav (asi 27 MB) si hra po prvním zapnutí stáhne sama.
+Obrázky postav a poslední novinky (asi 65 MB) si hra po prvním zapnutí stáhne sama.
 
 ## Aktualizace
 
